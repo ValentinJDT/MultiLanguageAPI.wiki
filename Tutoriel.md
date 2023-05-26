@@ -43,7 +43,7 @@ Cette langue par défaut est chargée quand un joueur a une langue non supporté
 ### langs
 
 Chaque plugin qui charge l'api a un dossier langs qui se génère dans son propre dossier de plugin.
-Ce dossier est vide. Vous pouvez créer ici les dossiers de traduction.
+Ce dossier est vide. Vous pouvez créer ici les fichiers de traduction de votre plugin.
 Pour information, les noms de fichiers doivent correspondre aux différentes langues valides. (Celles-ci sont listées dans le fichier config de LangAPI).
 
 Voici un exemple de fichier :
