@@ -30,7 +30,33 @@ public final class LangTest extends JavaPlugin {
 }
 ```
 
+## Définir des messages
+
+Lorsque vous lancez votre plugin, deux dossiers sont créés :
+
+### LangAPI
+
+Le dossier LangAPI est généré dans le dossier plugins.
+Il contient le fichier de config du plugin. Vous pouvez définir la langue par défaut pour l'ensemble de tous les plugins.
+Cette langue par défaut est chargée quand un joueur a une langue non supporté dans son client.
+
+### langs
+
+Chaque plugin qui charge l'api a un dossier langs qui se génère dans son propre dossier de plugin.
+Ce dossier est vide. Vous pouvez créer ici les dossiers de traduction.
+Pour information, les noms de fichiers doivent correspondre aux différentes langues valides. (Celles-ci sont listées dans le fichier config de LangAPI).
+
+Voici un exemple de fichier :
+
+fr.yml
+```yaml
+command:
+  basic:
+    message: "Commande exécutée avec succès !"
+```
+
 ## Récupérer un message
+
 Pour récupérer un message il existe différentes solutions :<br>
 `String getString(Player player, String path)`<br>
 `String getString(Lang lang, String path)`
