@@ -31,8 +31,8 @@ public final class LangTest extends JavaPlugin {
 ```
 
 ## Récupérer un message
-Pour récupérer un message il existe différentes solutions :
-`String getString(Player player, String path)`
+Pour récupérer un message il existe différentes solutions :<br>
+`String getString(Player player, String path)`<br>
 `String getString(Lang lang, String path)`
 
 Voici un exemple dans une commande :
