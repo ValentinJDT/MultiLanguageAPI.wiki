@@ -35,6 +35,13 @@ Pour récupérer un message il existe différentes solutions :<br>
 `String getString(Player player, String path)`<br>
 `String getString(Lang lang, String path)`
 
+Il y a plusieurs paramètres :
+* player : Le joueur qui recevra le message. Sa langue est calculé grâce à la langue de son client.
+* lang : La langue à choisir pour récupérer le message.
+* path : Le chemin du message à chercher dans la configuration. 
+
+Ce système fonctionne comme la classe FileConfiguration.
+
 Voici un exemple dans une commande :
 ```java
 import fr.mrcoq.lib.langapi.LangAPI;
