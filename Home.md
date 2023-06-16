@@ -6,6 +6,7 @@
 Après avoir implémenté l'api dans votre projet, importez dans votre classe principale MultiLanguageAPI :
 ```java
 import org.bukkit.plugin.java.JavaPlugin;
+import fr.mrcoq.lib.multilanguageapi.MultiLanguageAPI;
 
 public final class LangTest extends JavaPlugin {
 
@@ -70,7 +71,7 @@ Ce système fonctionne comme la classe FileConfiguration.
 
 Voici un exemple dans une commande :
 ```java
-import fr.mrcoq.lib.multilanguageapi.LangAPI;
+import fr.mrcoq.lib.multilanguageapi.MultiLanguageAPI;
 import fr.mrcoq.lib.multilanguageapi.exception.LangFileNotFoundException;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
@@ -90,7 +91,7 @@ public class BasicCommand implements CommandExecutor {
         }
 
         try {
-            player.sendMessage(langAPI.getString(player, "command.basic.message"));
+            player.sendMessage(multiLanguageApi.getString(player, "command.basic.message"));
         } catch(LangFileNotFoundException e) {
             e.printStackTrace();
         }
