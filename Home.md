@@ -1,21 +1,21 @@
-# Bienvenue dans le wiki de LangAPI !
+# Bienvenue dans le wiki de MultiLanguageAPI!
 
 
 ## Initialiser l'api
 
-Après avoir implémenté l'api dans votre projet, importez dans votre classe principale LangAPI :
+Après avoir implémenté l'api dans votre projet, importez dans votre classe principale MultiLanguageAPI :
 ```java
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class LangTest extends JavaPlugin {
 
-    private static LangAPI langAPI;
+    private static MultiLanguageAPI multiLanguageApi;
 
     @Override
     public void onEnable() {
         // Plugin startup logic
 
-        this.langAPI = new LangAPI(this);
+        multiLanguageApi = new MultiLanguageAPI(this);
     }
 
     @Override
@@ -23,8 +23,8 @@ public final class LangTest extends JavaPlugin {
         // Plugin shutdown logic
     }
     
-    public static LangAPI getLangAPI() {
-        return langAPI;
+    public static MultiLanguageAPI getMultiLanguageAPI() {
+        return multiLanguageApi;
     }
 
 }
@@ -34,9 +34,9 @@ public final class LangTest extends JavaPlugin {
 
 Lorsque vous lancez votre plugin, deux dossiers sont créés :
 
-### LangAPI
+### MultiLanguageAPI
 
-Le dossier `LangAPI` est généré dans le dossier `plugins`.<br>
+Le dossier `MultiLanguageAPI` est généré dans le dossier `plugins`.<br>
 Il contient le fichier `config.yml` de l'api. Vous pouvez définir la langue par défaut pour l'ensemble de tous les plugins.<br>
 Cette langue par défaut est chargée quand un joueur a une langue non supportée dans son client.
 
@@ -44,7 +44,7 @@ Cette langue par défaut est chargée quand un joueur a une langue non supporté
 
 Chaque plugin qui charge l'api a un dossier `langs` qui se génère dans son propre dossier de plugin.<br>
 Ce dossier est vide. Vous pouvez créer ici les fichiers de traduction de votre plugin.<br>
-Pour information, les noms de fichiers doivent correspondre aux différentes langues valides. (Celles-ci sont listées dans le fichier `config.yml` de LangAPI).
+Pour information, les noms de fichiers doivent correspondre aux différentes langues valides. (Celles-ci sont listées dans le fichier `config.yml` de MultiLanguageAPI).
 
 Voici un exemple de fichier :
 
@@ -70,8 +70,8 @@ Ce système fonctionne comme la classe FileConfiguration.
 
 Voici un exemple dans une commande :
 ```java
-import fr.mrcoq.lib.langapi.LangAPI;
-import fr.mrcoq.lib.langapi.exception.LangFileNotFoundException;
+import fr.mrcoq.lib.multilanguageapi.LangAPI;
+import fr.mrcoq.lib.multilanguageapi.exception.LangFileNotFoundException;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
@@ -79,7 +79,7 @@ import org.bukkit.entity.Player;
 
 public class BasicCommand implements CommandExecutor {
 
-    private LangAPI langAPI = LangTest.getLangAPI();
+    private MultiLanguageAPI multiLanguageApi = LangTest.getMultiLanguageAPI();
 
     @Override
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
