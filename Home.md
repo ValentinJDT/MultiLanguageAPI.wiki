@@ -3,7 +3,7 @@
 
 ## Initialiser l'api
 
-Après avoir importé l'api, importez dans votre classe principale LangAPI :
+Après avoir implémenté l'api dans votre projet, importez dans votre classe principale LangAPI :
 ```java
 import org.bukkit.plugin.java.JavaPlugin;
 
