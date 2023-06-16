@@ -36,7 +36,7 @@ Lorsque vous lancez votre plugin, deux dossiers sont créés :
 
 ### LangAPI
 
-Le dossier `LangAPI` est généré dans le dossier plugins.<br>
+Le dossier `LangAPI` est généré dans le dossier `plugins`.<br>
 Il contient le fichier `config.yml` de l'api. Vous pouvez définir la langue par défaut pour l'ensemble de tous les plugins.<br>
 Cette langue par défaut est chargée quand un joueur a une langue non supporté dans son client.
 
